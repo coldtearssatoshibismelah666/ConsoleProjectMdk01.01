@@ -1,0 +1,8 @@
+C:\Users\stud.R213-10\Documents\21ИТ Венедиктов\ConsoleBankApp\bin\Debug\ConsoleBankApp.exe.config
+C:\Users\stud.R213-10\Documents\21ИТ Венедиктов\ConsoleBankApp\bin\Debug\ConsoleBankApp.exe
+C:\Users\stud.R213-10\Documents\21ИТ Венедиктов\ConsoleBankApp\bin\Debug\ConsoleBankApp.pdb
+C:\Users\stud.R213-10\Documents\21ИТ Венедиктов\ConsoleBankApp\obj\Debug\ConsoleBankApp.csproj.AssemblyReference.cache
+C:\Users\stud.R213-10\Documents\21ИТ Венедиктов\ConsoleBankApp\obj\Debug\ConsoleBankApp.csproj.SuggestedBindingRedirects.cache
+C:\Users\stud.R213-10\Documents\21ИТ Венедиктов\ConsoleBankApp\obj\Debug\ConsoleBankApp.csproj.CoreCompileInputs.cache
+C:\Users\stud.R213-10\Documents\21ИТ Венедиктов\ConsoleBankApp\obj\Debug\ConsoleBankApp.exe
+C:\Users\stud.R213-10\Documents\21ИТ Венедиктов\ConsoleBankApp\obj\Debug\ConsoleBankApp.pdb
